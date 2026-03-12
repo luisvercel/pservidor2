@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.4.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" baseProfile="tiny" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" viewBox="0 0 300 300" overflow="visible" xml:space="preserve">
+<g>
+	<g>
+		<g>
+			<polygon fill="#8B5E3C" points="43.261,209.175 68.345,102.565 200.039,102.565 225.124,209.175 			"/>
+			<path fill="#FFCD00" d="M206.31,184.09v25.085h-40.762v6.271c0,3.449-2.822,6.271-6.271,6.271h-50.169
+				c-3.449,0-6.271-2.822-6.271-6.271v-6.271H62.074V184.09H206.31z"/>
+			<path fill="#A97C50" d="M225.124,209.175v56.44c0,3.449-2.822,6.271-6.271,6.271H49.532c-3.449,0-6.271-2.822-6.271-6.271v-56.44
+				h59.576v6.271c0,3.449,2.822,6.271,6.271,6.271h50.169c3.449,0,6.271-2.822,6.271-6.271v-6.271H225.124z"/>
+			<path fill="#FFCD00" d="M109.108,253.072h50.169c3.463,0,6.271-2.808,6.271-6.271c0-3.464-2.808-6.271-6.271-6.271h-50.169
+				c-3.463,0-6.271,2.808-6.271,6.271C102.837,250.265,105.644,253.072,109.108,253.072z"/>
+			<rect x="74.617" y="121.379" fill="#FFDE55" width="119.152" height="31.356"/>
+			<rect x="68.345" y="152.734" fill="#FFDA44" width="131.694" height="31.356"/>
+			<rect x="80.888" y="90.023" fill="#FFEB99" width="106.609" height="31.356"/>
+		</g>
+		<g>
+			<path fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
+				M109.108,253.072h50.169c3.463,0,6.271-2.808,6.271-6.271c0-3.464-2.808-6.271-6.271-6.271h-50.169
+				c-3.463,0-6.271,2.808-6.271,6.271C102.837,250.265,105.644,253.072,109.108,253.072z"/>
+			<path fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
+				M225.124,209.175v56.44c0,3.449-2.822,6.271-6.271,6.271H49.532c-3.449,0-6.271-2.822-6.271-6.271v-56.44h59.576v6.271
+				c0,3.449,2.822,6.271,6.271,6.271h50.169c3.449,0,6.271-2.822,6.271-6.271v-6.271H225.124z"/>
+			
+				<polyline fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+				206.31,209.175 206.31,184.09 62.074,184.09 62.074,209.175 			"/>
+			
+				<polyline fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+				200.039,180.954 200.039,152.734 68.345,152.734 68.345,180.954 			"/>
+			
+				<polyline fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+				193.768,149.599 193.768,121.379 74.617,121.379 74.617,149.599 			"/>
+			
+				<polyline fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+				187.497,118.243 187.497,90.023 80.888,90.023 80.888,118.243 			"/>
+			
+				<polyline fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+				43.261,209.175 68.345,102.565 80.47,102.565 			"/>
+			
+				<polyline fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+				188.359,102.565 200.039,102.565 225.124,209.175 			"/>
+		</g>
+	</g>
+	<g>
+		<path fill="#1DDB3C" d="M188.724,93.107c-66.605,2.417-77.347,78.959-77.347,78.959C92.309,55.777,188.724,58.999,188.724,58.999
+			V28.114l68.015,46.731l-68.263,48.563L188.724,93.107z"/>
+		<path fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
+			M188.724,93.107c-66.605,2.417-77.347,78.959-77.347,78.959C92.309,55.777,188.724,58.999,188.724,58.999V28.114l68.015,46.731
+			l-68.263,48.563L188.724,93.107z"/>
+	</g>
+</g>
+</svg>

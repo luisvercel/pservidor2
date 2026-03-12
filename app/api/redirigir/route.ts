@@ -10,9 +10,13 @@ export async function POST(request: NextRequest) {
 
     console.log( config.baseUrlAPI + body.endpoint);
 
+    const { endpoint, ...bodyFinal } = body;
+
+    console.log( bodyFinal );
+
     const externalResponse = await fetch(config.baseUrlAPI + body.endpoint, {
       method: 'POST',
-      body: JSON.stringify(body),
+      body: JSON.stringify(bodyFinal),
       headers: {
           "Content-Type": "application/json",
         }
